@@ -1,0 +1,6 @@
+sleeping - Not Completed
+eating - Completed
+shopping - Not Completed
+reading - Completed
+cleaning - Completed
+lecturing - Not Completed
